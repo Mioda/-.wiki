@@ -1,1 +1,1 @@
-1. [А Б В Г]
+1. [А Б В Г] (https://github.com/Mioda/-/wiki/%D0%A5%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%AD%D0%99-%D0%9C%D0%90%D0%9A%D0%90%D0%A0%D0%95%D0%9D%D0%90)
