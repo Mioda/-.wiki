@@ -1,1 +1,1 @@
-Welcome to the - wiki!
+1. [А Б В Г]
